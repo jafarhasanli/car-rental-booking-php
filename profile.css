@@ -1,0 +1,157 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: transparent;
+    color: #fff; /* Set text color to white */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: rgba(197, 49, 197, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings and Paragraphs */
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff; /* White text */
+}
+
+p {
+    text-align: center;
+    font-size: 1rem;
+    color: #fff; /* White text */
+}
+
+.text-center {
+    text-align: center;
+    color: #fff; /* White text */
+}
+
+/* Profile Photo Section */
+.profile-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.profile-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #3498db;
+}
+
+.profile-photo input[type="file"] {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    color: #333;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.profile-photo button {
+    margin-top: 0.5rem;
+    background-color: #3498db;
+    color: #fff; /* White text */
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.profile-photo button:hover {
+    background-color: #2980b9;
+}
+
+/* Reservations Section */
+.reservations {
+    margin-top: 2rem;
+}
+
+.reservations h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff; /* White text */
+    margin-bottom: 1rem;
+}
+
+.reservation-item {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1); /* Slightly transparent white background */
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reservation-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 1rem;
+    border: 2px solid #fff;
+}
+
+.reservation-item span {
+    font-size: 1rem;
+    color: #fff; /* White text */
+}
+
+.reservation-item strong {
+    display: block;
+    font-size: 1.1rem;
+    color: #fff; /* White text */
+    margin-bottom: 0.5rem;
+}
+
+/* Buttons Section */
+.buttons {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.buttons a {
+    text-decoration: none;
+    background-color: #e74c3c;
+    color: #fff; /* White text */
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin: 0 0.5rem;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.buttons a:hover {
+    background-color: #c0392b;
+}
+
+
+@media (max-width: 768px) {
+    .reservation-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .reservation-item img {
+        margin-bottom: 1rem;
+    }
+}

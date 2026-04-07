@@ -1,0 +1,60 @@
+body {
+    background: linear-gradient(to bottom,rgb(110, 17, 74), #e5e7eb);
+    font-family: 'Arial', sans-serif;
+}
+
+.card {
+    background: #21002e;
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.header {
+    background: #2f2f30;
+    color: rgb(243, 6, 223);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.form-container {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.back-btn {
+    margin-top: 15px;
+    display: block;
+    text-align: center;
+    color: #3b82f6;
+    font-weight: bold;
+}
+
+ul.booked-dates {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+ul.booked-dates li {
+    background: #2f2f30;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+ul.booked-dates li:nth-child(odd) {
+    background: #2f2f30;
+}
